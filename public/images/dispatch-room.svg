@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dr-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e1422"/>
+      <stop offset="100%" stop-color="#161f34"/>
+    </linearGradient>
+    <radialGradient id="dr-glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2f8f8c" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2f8f8c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dr-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2942"/>
+      <stop offset="100%" stop-color="#131a2c"/>
+    </linearGradient>
+    <linearGradient id="dr-desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222c46"/>
+      <stop offset="100%" stop-color="#0e1422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#dr-bg)"/>
+  <rect width="1200" height="900" fill="url(#dr-glow)"/>
+
+  <!-- wall of screens -->
+  <g>
+    <!-- row 1 -->
+    <g>
+      <rect x="60" y="80" width="330" height="200" rx="10" fill="url(#dr-screen)" stroke="#2c3a58" stroke-width="2"/>
+      <rect x="415" y="80" width="330" height="200" rx="10" fill="url(#dr-screen)" stroke="#2c3a58" stroke-width="2"/>
+      <rect x="770" y="80" width="330" height="200" rx="10" fill="url(#dr-screen)" stroke="#2c3a58" stroke-width="2"/>
+    </g>
+    <!-- row 2 -->
+    <g>
+      <rect x="60" y="304" width="330" height="200" rx="10" fill="url(#dr-screen)" stroke="#2c3a58" stroke-width="2"/>
+      <rect x="415" y="304" width="330" height="200" rx="10" fill="url(#dr-screen)" stroke="#2c3a58" stroke-width="2"/>
+      <rect x="770" y="304" width="330" height="200" rx="10" fill="url(#dr-screen)" stroke="#2c3a58" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- route lines + pins on each screen -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M90,220 C160,150 220,250 300,180 S 360,120 380,150" stroke="#5fd8d3" stroke-width="3" stroke-dasharray="2 8" opacity="0.9"/>
+    <path d="M445,240 C500,160 560,260 620,190 S 700,140 730,170" stroke="#e8c26a" stroke-width="3" stroke-dasharray="2 8" opacity="0.9"/>
+    <path d="M800,200 C850,260 900,150 960,220 S 1040,260 1070,210" stroke="#4fddb0" stroke-width="3" stroke-dasharray="2 8" opacity="0.9"/>
+    <path d="M90,440 C150,400 210,470 280,410 S 350,380 380,410" stroke="#e2624a" stroke-width="3" stroke-dasharray="2 8" opacity="0.9"/>
+    <path d="M445,470 C500,410 570,460 630,400 S 700,420 730,400" stroke="#5fd8d3" stroke-width="3" stroke-dasharray="2 8" opacity="0.9"/>
+    <path d="M800,420 C860,470 910,400 970,450 S 1030,400 1070,440" stroke="#e8c26a" stroke-width="3" stroke-dasharray="2 8" opacity="0.9"/>
+  </g>
+  <g fill="#5fd8d3">
+    <circle cx="90" cy="220" r="4"/><circle cx="380" cy="150" r="4"/>
+    <circle cx="800" cy="200" r="4"/><circle cx="1070" cy="210" r="4"/>
+  </g>
+  <g fill="#e8c26a">
+    <circle cx="445" cy="240" r="4"/><circle cx="730" cy="170" r="4"/>
+    <circle cx="800" cy="420" r="4"/><circle cx="1070" cy="440" r="4"/>
+  </g>
+
+  <!-- desk + dispatcher silhouette -->
+  <rect x="0" y="700" width="1200" height="200" fill="url(#dr-desk)"/>
+  <rect x="120" y="640" width="960" height="70" rx="10" fill="#182036" stroke="#2c3a58" stroke-width="2"/>
+  <!-- dispatcher shoulders/head silhouette, centered, facing screens -->
+  <g fill="#0b0f1a">
+    <ellipse cx="600" cy="760" rx="110" ry="60"/>
+    <circle cx="600" cy="660" r="42"/>
+  </g>
+  <!-- ambient console glow -->
+  <rect x="120" y="640" width="960" height="8" fill="#5fd8d3" opacity="0.35"/>
+
+  <!-- floor reflection hint -->
+  <rect x="0" y="860" width="1200" height="40" fill="#0b0f1a"/>
+</svg>
